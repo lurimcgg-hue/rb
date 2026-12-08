@@ -1,0 +1,11 @@
+# ===== /antispam settings =====
+default-enabled: true
+cooldown-seconds: 3
+max-same-messages: 3
+
+messages:
+  antispam-on: "{p_spam} &aᴀɴᴛɪꜱᴘᴀᴍ ᴇɴᴀʙʟᴇᴅ"
+  antispam-off: "{p_spam} &cᴀɴᴛɪꜱᴘᴀᴍ ᴅɪꜱᴀʙʟᴇᴅ"
+  antispam-usage: "{p_spam} &cᴜꜱᴀɢᴇ: /antispam <on|off>"
+  spam-cooldown: "{p_spam} &cʏᴏᴜ ᴄᴀɴ ꜱᴇɴᴅ ᴀ ᴍᴇꜱꜱᴀɢᴇ ᴀꜰᴛᴇʀ &e{seconds}"
+  spam-repeat: "{p_spam} &cʏᴏᴜ ᴄᴀɴɴᴏᴛ ꜱᴇɴᴅ ᴛʜᴇ ꜱᴀᴍᴇ ᴍᴇꜱꜱᴀɢᴇ ᴍᴏʀᴇ ᴛʜᴀɴ &e{max} &cᴛɪᴍᴇꜱ"

@@ -1,0 +1,47 @@
+cooldown: 10800
+items:
+  1:
+    id: IRON_AXE
+    amount: 1
+  2:
+    id: IRON_PICKAXE
+    amount: 1
+  3:
+    id: IRON_SWORD
+    amount: 1
+display:
+  default:
+    id: IRON_AXE
+    name: '&6&lɪʀᴏɴ &6ᴋɪᴛ'
+    lore:
+      - '&fᴛʜɪꜱ ᴋɪᴛ ɪɴᴄʟᴜᴅᴇꜱ:'
+      - '&8- &7x1 ɪʀᴏɴ ᴀxᴇ'
+      - '&8- &7x1 ɪʀᴏɴ ᴘɪᴄᴋᴀxᴇ'
+      - '&8- &7x1 ɪʀᴏɴ ꜱᴡᴏʀᴅ'
+      - ' '
+      - '&7ᴄᴏᴏʟᴅᴏᴡɴ: &e3 ʜᴏᴜʀꜱ'
+      - ''
+      - '&aʟᴇꜰᴛ ᴄʟɪᴄᴋ ᴛᴏ ᴄʟᴀɪᴍ!'
+      - '&eʀɪɢʜᴛ ᴄʟɪᴄᴋ ᴛᴏ ᴘʀᴇᴠɪᴇᴡ!'
+    item_flags:
+      - HIDE_ATTRIBUTES
+  cooldown:
+    id: IRON_AXE
+    name: "&6&lɪʀᴏɴ &6ᴋɪᴛ"
+    lore:
+      - '&fᴛʜɪꜱ ᴋɪᴛ ɪɴᴄʟᴜᴅᴇꜱ:'
+      - '&8- &7x1 ɪʀᴏɴ ᴀxᴇ'
+      - '&8- &7x1 ɪʀᴏɴ ᴘɪᴄᴋᴀxᴇ'
+      - '&8- &7x1 ɪʀᴏɴ ꜱᴡᴏʀᴅ'
+      - ' '
+      - "&cʏᴏᴜ ɴᴇᴇᴅ ᴛᴏ ᴡᴀɪᴛ &7%time%"
+      - "&cᴛᴏ ᴄʟᴀɪᴍ ᴛʜɪꜱ ᴋɪᴛ ᴀɢᴀɪɴ."
+    item_flags:
+      - HIDE_ATTRIBUTES
+actions:
+  claim:
+    1:
+      action: "playsound: BLOCK_NOTE_BLOCK_PLING;10;2"
+  error:
+    1:
+      action: "playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1"

@@ -1,0 +1,58 @@
+inventories:
+  main_inventory:
+    slots: 54
+    title: "&6&lᴋɪᴛꜱ"
+    0;1;7;8;9;17;36;44;45;46;52;53:
+      item:
+        id: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+    20:
+      type: "kit: iron"
+    24:
+      type: "kit: food"
+    49:
+      item:
+        id: "DIAMOND_BLOCK"
+        name: "&6ᴘʀᴇᴍɪᴜᴍ ᴋɪᴛꜱ"
+      open_inventory: premium_kits_inventory
+  premium_kits_inventory:
+    slots: 54
+    title: "&6&lᴘʀᴇᴍɪᴜᴍ ᴋɪᴛꜱ"
+    0;1;7;8;9;17;36;44;45;46;52;53:
+      item:
+        id: "YELLOW_STAINED_GLASS_PANE"
+        name: " "
+    22:
+      type: "kit: diamond"
+    49:
+      item:
+        id: "IRON_BLOCK"
+        name: "&6ɴᴏʀᴍᴀʟ ᴋɪᴛꜱ"
+      open_inventory: main_inventory
+  preview_inventory:
+    slots: 54
+    title: "&6&lᴋɪᴛ ᴘʀᴇᴠɪᴇᴡ"
+    45:
+      item:
+        id: "ARROW"
+        name: "&7ɢᴏ ʙᴀᴄᴋ"
+      open_inventory: previous
+  buy_requirements_inventory:
+    slots: 27
+    title: "&6&lʙᴜʏ ᴋɪᴛ ʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ"
+    13:
+      item:
+        id: "BOOK"
+        name: "&6&lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ"
+        lore:
+          - "%kit_requirements_message%"
+    10:
+      item:
+        id: "RED_STAINED_GLASS_PANE"
+        name: "&6ɢᴏ ʙᴀᴄᴋ"
+      type: buy_no
+    16:
+      item:
+        id: "GREEN_STAINED_GLASS_PANE"
+        name: "&aʙᴜʏ"
+      type: buy_yes

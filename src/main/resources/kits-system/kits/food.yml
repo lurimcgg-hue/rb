@@ -1,0 +1,38 @@
+cooldown: 3600
+items:
+  1:
+    id: COOKED_BEEF
+    amount: 5
+  2:
+    id: COOKED_CHICKEN
+    amount: 5
+display:
+  default:
+    id: COOKED_BEEF
+    name: '&6&lꜰᴏᴏᴅ &6ᴋɪᴛ'
+    lore:
+      - '&fᴛʜɪꜱ ᴋɪᴛ ɪɴᴄʟᴜᴅᴇꜱ:'
+      - '&8- &7x5 ᴄᴏᴏᴋᴇᴅ ʙᴇᴇꜰ'
+      - '&8- &7x5 ᴄᴏᴏᴋᴇᴅ ᴄʜɪᴄᴋᴇɴ'
+      - ' '
+      - '&7ᴄᴏᴏʟᴅᴏᴡɴ: &e1 ʜᴏᴜʀ'
+      - ''
+      - '&aʟᴇꜰᴛ ᴄʟɪᴄᴋ ᴛᴏ ᴄʟᴀɪᴍ!'
+      - '&eʀɪɢʜᴛ ᴄʟɪᴄᴋ ᴛᴏ ᴘʀᴇᴠɪᴇᴡ!'
+  cooldown:
+    id: COOKED_BEEF
+    name: "&6&lꜰᴏᴏᴅ &6ᴋɪᴛ"
+    lore:
+      - '&fᴛʜɪꜱ ᴋɪᴛ ɪɴᴄʟᴜᴅᴇꜱ:'
+      - '&8- &7x5 ᴄᴏᴏᴋᴇᴅ ʙᴇᴇꜰ'
+      - '&8- &7x5 ᴄᴏᴏᴋᴇᴅ ᴄʜɪᴄᴋᴇɴ'
+      - ' '
+      - "&cʏᴏᴜ ɴᴇᴇᴅ ᴛᴏ ᴡᴀɪᴛ &7%time%"
+      - "&cᴛᴏ ᴄʟᴀɪᴍ ᴛʜɪꜱ ᴋɪᴛ ᴀɢᴀɪɴ."
+actions:
+  claim:
+    1:
+      action: "playsound: BLOCK_NOTE_BLOCK_PLING;10;2"
+  error:
+    1:
+      action: "playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1"

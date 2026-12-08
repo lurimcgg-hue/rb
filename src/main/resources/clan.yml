@@ -1,0 +1,120 @@
+# ===== Clans (ᴄʟᴀɴʀᴇᴠᴏɴ) =====
+# /clan and /cc. Data is saved in clans-data.yml. Use /revon reload after editing.
+
+max-members: 20
+invite-expire-seconds: 60
+friendly-fire-default: false   # default for new clans (leader/officers toggle with /clan ff)
+announce-create: true
+chat-message-color: "white"
+
+name:
+  min-length: 3
+  max-length: 16
+tag:
+  min-length: 2
+  max-length: 5
+blocked-words:
+  - "admin"
+  - "owner"
+  - "staff"
+
+# PlaceholderAPI: %revon_clan% %revon_clan_tag% %revon_clan_formatted%
+# also: %revon_clan_role% %revon_clan_members% %revon_clan_online% %revon_clan_owner% %revon_clan_has%
+placeholders:
+  tag: "{tag}"                         # %revon_clan_tag%
+  formatted: "&8[&6{tag}&8]"            # %revon_clan_formatted%  ({tag} {name})
+  none-name: ""                        # shown when the player has no clan
+  none-tag: ""
+  none-formatted: ""
+
+roles:
+  leader: "&6ʟᴇᴀᴅᴇʀ"
+  officer: "&eᴏꜰꜰɪᴄᴇʀ"
+  member: "&7ᴍᴇᴍʙᴇʀ"
+
+state:
+  online: "&a●"
+  offline: "&c●"
+  on: "&cᴏɴ"
+  off: "&aᴏꜰꜰ"
+
+help:
+  - "&8&m----------------&r &6ᴄʟᴀɴꜱ &8&m----------------"
+  - "&6/clan create <name> <tag> &8- &7ᴄʀᴇᴀᴛᴇ ᴀ ᴄʟᴀɴ"
+  - "&6/clan invite <player> &8- &7ɪɴᴠɪᴛᴇ ᴀ ᴘʟᴀʏᴇʀ"
+  - "&6/clan accept [clan] &8| &6/clan deny"
+  - "&6/clan leave &8| &6/clan kick <player>"
+  - "&6/clan promote|demote <player> &8- &7ᴏꜰꜰɪᴄᴇʀꜱ"
+  - "&6/clan transfer <player> &8- &7ɴᴇᴡ ʟᴇᴀᴅᴇʀ"
+  - "&6/clan info [clan] &8| &6/clan members &8| &6/clan list [page]"
+  - "&6/clan tag <tag> &8| &6/clan rename <name> &8| &6/clan ff"
+  - "&6/clan chat &8ᴏʀ &6/cc <message> &8- &7ᴄʟᴀɴ ᴄʜᴀᴛ"
+  - "&6/clan disband &8- &7ᴅᴇʟᴇᴛᴇ ᴛʜᴇ ᴄʟᴀɴ"
+
+info:
+  - "&8&m----------------&r &6{name} &7[&6{tag}&7] &8&m----------------"
+  - "&7ʟᴇᴀᴅᴇʀ: &e{leader}"
+  - "&7ᴍᴇᴍʙᴇʀꜱ: &e{members}&7/&e{max} &8(&a{online} ᴏɴʟɪɴᴇ&8)"
+  - "&7ꜰʀɪᴇɴᴅʟʏ ꜰɪʀᴇ: {ff}"
+  - "&7ᴄʀᴇᴀᴛᴇᴅ: &e{created}"
+
+messages:
+  clan-usage-create: "{p_clan} &cᴜꜱᴀɢᴇ: /clan create <name> <tag>"
+  clan-usage-invite: "{p_clan} &cᴜꜱᴀɢᴇ: /clan invite <player>"
+  clan-usage-kick: "{p_clan} &cᴜꜱᴀɢᴇ: /clan kick <player>"
+  clan-usage-promote: "{p_clan} &cᴜꜱᴀɢᴇ: /clan promote <player>"
+  clan-usage-demote: "{p_clan} &cᴜꜱᴀɢᴇ: /clan demote <player>"
+  clan-usage-transfer: "{p_clan} &cᴜꜱᴀɢᴇ: /clan transfer <player>"
+  clan-usage-tag: "{p_clan} &cᴜꜱᴀɢᴇ: /clan tag <tag>"
+  clan-usage-rename: "{p_clan} &cᴜꜱᴀɢᴇ: /clan rename <name>"
+  clan-usage-admin: "{p_clan} &cᴜꜱᴀɢᴇ: /clan admin disband <clan>"
+  clan-already-in: "{p_clan} &cʏᴏᴜ ᴀʀᴇ ᴀʟʀᴇᴀᴅʏ ɪɴ ᴀ ᴄʟᴀɴ."
+  clan-not-in: "{p_clan} &cʏᴏᴜ ᴀʀᴇ ɴᴏᴛ ɪɴ ᴀ ᴄʟᴀɴ."
+  clan-created: "{p_clan} &aᴄʟᴀɴ &e{name} &7[&6{tag}&7] &aᴄʀᴇᴀᴛᴇᴅ."
+  clan-created-broadcast: "{p_clan} &e{player} &7ᴄʀᴇᴀᴛᴇᴅ ᴛʜᴇ ᴄʟᴀɴ &6{name} &7[&6{tag}&7]"
+  clan-name-invalid: "{p_clan} &cɪɴᴠᴀʟɪᴅ ɴᴀᴍᴇ. ᴜꜱᴇ {min}-{max} ʟᴇᴛᴛᴇʀꜱ, ɴᴜᴍʙᴇʀꜱ ᴏʀ _"
+  clan-name-taken: "{p_clan} &cᴛʜᴀᴛ ᴄʟᴀɴ ɴᴀᴍᴇ ɪꜱ ᴀʟʀᴇᴀᴅʏ ᴛᴀᴋᴇɴ."
+  clan-tag-invalid: "{p_clan} &cɪɴᴠᴀʟɪᴅ ᴛᴀɢ. ᴜꜱᴇ {min}-{max} ʟᴇᴛᴛᴇʀꜱ ᴏʀ ɴᴜᴍʙᴇʀꜱ."
+  clan-tag-taken: "{p_clan} &cᴛʜᴀᴛ ᴛᴀɢ ɪꜱ ᴀʟʀᴇᴀᴅʏ ᴛᴀᴋᴇɴ."
+  clan-blocked-word: "{p_clan} &cᴛʜᴀᴛ ɴᴀᴍᴇ ᴏʀ ᴛᴀɢ ɪꜱ ɴᴏᴛ ᴀʟʟᴏᴡᴇᴅ."
+  clan-unknown: "{p_clan} &cᴄʟᴀɴ &e{name} &cᴅᴏᴇꜱ ɴᴏᴛ ᴇxɪꜱᴛ."
+  clan-leader-only: "{p_clan} &cᴏɴʟʏ ᴛʜᴇ ᴄʟᴀɴ ʟᴇᴀᴅᴇʀ ᴄᴀɴ ᴅᴏ ᴛʜɪꜱ."
+  clan-officer-only: "{p_clan} &cᴏɴʟʏ ᴄʟᴀɴ ᴏꜰꜰɪᴄᴇʀꜱ ᴀɴᴅ ᴛʜᴇ ʟᴇᴀᴅᴇʀ ᴄᴀɴ ᴅᴏ ᴛʜɪꜱ."
+  clan-disband-confirm: "{p_clan} &cᴛʜɪꜱ ᴅᴇʟᴇᴛᴇꜱ ʏᴏᴜʀ ᴄʟᴀɴ. ᴛʏᴘᴇ &e/clan disband confirm &cᴡɪᴛʜɪɴ 15 ꜱᴇᴄᴏɴᴅꜱ."
+  clan-disbanded: "{p_clan} &cᴛʜᴇ ᴄʟᴀɴ &e{name} &cᴡᴀꜱ ᴅɪꜱʙᴀɴᴅᴇᴅ."
+  clan-admin-disbanded: "{p_clan} &aᴄʟᴀɴ &e{name} &aᴅɪꜱʙᴀɴᴅᴇᴅ."
+  clan-invited-sender: "{p_clan} &aɪɴᴠɪᴛᴀᴛɪᴏɴ ꜱᴇɴᴛ ᴛᴏ &e{player}"
+  clan-invited-target: "{p_clan} &e{inviter} &7ɪɴᴠɪᴛᴇᴅ ʏᴏᴜ ᴛᴏ ᴛʜᴇ ᴄʟᴀɴ &6{clan}&7. ᴜꜱᴇ &a/clan accept &7({seconds}ꜱ) ᴏʀ &c/clan deny"
+  clan-target-in-clan: "{p_clan} &e{player} &cɪꜱ ᴀʟʀᴇᴀᴅʏ ɪɴ ᴀ ᴄʟᴀɴ."
+  clan-full: "{p_clan} &cᴛʜᴇ ᴄʟᴀɴ ɪꜱ ꜰᴜʟʟ (ᴍᴀx {max} ᴍᴇᴍʙᴇʀꜱ)."
+  clan-accept-none: "{p_clan} &cʏᴏᴜ ʜᴀᴠᴇ ɴᴏ ᴘᴇɴᴅɪɴɢ ɪɴᴠɪᴛᴀᴛɪᴏɴꜱ."
+  clan-accept-multiple: "{p_clan} &7ʏᴏᴜ ʜᴀᴠᴇ ꜱᴇᴠᴇʀᴀʟ ɪɴᴠɪᴛᴀᴛɪᴏɴꜱ: &e{clans}&7. ᴜꜱᴇ &a/clan accept <clan>"
+  clan-joined: "{p_clan} &aʏᴏᴜ ᴊᴏɪɴᴇᴅ ᴛʜᴇ ᴄʟᴀɴ &e{clan}"
+  clan-member-joined: "{p_clan} &e{player} &aᴊᴏɪɴᴇᴅ ᴛʜᴇ ᴄʟᴀɴ."
+  clan-deny-done: "{p_clan} &7ɪɴᴠɪᴛᴀᴛɪᴏɴꜱ ᴅᴇᴄʟɪɴᴇᴅ."
+  clan-leave-leader: "{p_clan} &cᴛʜᴇ ʟᴇᴀᴅᴇʀ ᴄᴀɴɴᴏᴛ ʟᴇᴀᴠᴇ. ᴜꜱᴇ &e/clan transfer &cᴏʀ &e/clan disband"
+  clan-left: "{p_clan} &7ʏᴏᴜ ʟᴇꜰᴛ ᴛʜᴇ ᴄʟᴀɴ &e{clan}"
+  clan-member-left: "{p_clan} &e{player} &cʟᴇꜰᴛ ᴛʜᴇ ᴄʟᴀɴ."
+  clan-not-member: "{p_clan} &e{player} &cɪꜱ ɴᴏᴛ ɪɴ ʏᴏᴜʀ ᴄʟᴀɴ."
+  clan-cannot-target: "{p_clan} &cʏᴏᴜ ᴄᴀɴɴᴏᴛ ᴅᴏ ᴛʜɪꜱ ᴛᴏ ᴛʜᴀᴛ ᴘʟᴀʏᴇʀ."
+  clan-kicked-sender: "{p_clan} &aʏᴏᴜ ᴋɪᴄᴋᴇᴅ &e{player}"
+  clan-kicked-target: "{p_clan} &cʏᴏᴜ ᴡᴇʀᴇ ᴋɪᴄᴋᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ᴄʟᴀɴ &e{clan}"
+  clan-member-kicked: "{p_clan} &e{player} &cᴡᴀꜱ ᴋɪᴄᴋᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ᴄʟᴀɴ."
+  clan-promote-max: "{p_clan} &cᴛʜᴀᴛ ᴘʟᴀʏᴇʀ ɪꜱ ᴀʟʀᴇᴀᴅʏ ᴀɴ ᴏꜰꜰɪᴄᴇʀ. ᴜꜱᴇ &e/clan transfer &cᴛᴏ ʜᴀɴᴅ ᴏᴠᴇʀ ᴛʜᴇ ᴄʟᴀɴ."
+  clan-demote-min: "{p_clan} &cᴛʜᴀᴛ ᴘʟᴀʏᴇʀ ɪꜱ ᴀʟʀᴇᴀᴅʏ ᴀ ᴍᴇᴍʙᴇʀ."
+  clan-promoted: "{p_clan} &e{player} &aᴡᴀꜱ ᴘʀᴏᴍᴏᴛᴇᴅ ᴛᴏ {role}"
+  clan-demoted: "{p_clan} &e{player} &cᴡᴀꜱ ᴅᴇᴍᴏᴛᴇᴅ ᴛᴏ {role}"
+  clan-transferred: "{p_clan} &e{player} &7ɪꜱ ɴᴏᴡ ᴛʜᴇ ᴄʟᴀɴ ʟᴇᴀᴅᴇʀ."
+  clan-tag-changed: "{p_clan} &7ᴛʜᴇ ᴄʟᴀɴ ᴛᴀɢ ɪꜱ ɴᴏᴡ &6{tag}"
+  clan-renamed: "{p_clan} &7ᴛʜᴇ ᴄʟᴀɴ ᴡᴀꜱ ʀᴇɴᴀᴍᴇᴅ ᴛᴏ &6{name}"
+  clan-ff-on: "{p_clan} &cꜰʀɪᴇɴᴅʟʏ ꜰɪʀᴇ ɪꜱ ɴᴏᴡ &lᴏɴ &cɪɴ ʏᴏᴜʀ ᴄʟᴀɴ."
+  clan-ff-off: "{p_clan} &aꜰʀɪᴇɴᴅʟʏ ꜰɪʀᴇ ɪꜱ ɴᴏᴡ &lᴏꜰꜰ &aɪɴ ʏᴏᴜʀ ᴄʟᴀɴ."
+  clan-ff-block: "&c&lʏᴏᴜ ᴄᴀɴɴᴏᴛ ʜᴜʀᴛ ʏᴏᴜʀ ᴄʟᴀɴ ᴍᴇᴍʙᴇʀꜱ"
+  clan-chat-on: "{p_clan} &aᴄʟᴀɴ ᴄʜᴀᴛ ᴇɴᴀʙʟᴇᴅ. ᴇᴠᴇʀʏᴛʜɪɴɢ ʏᴏᴜ ᴡʀɪᴛᴇ ɢᴏᴇꜱ ᴛᴏ ʏᴏᴜʀ ᴄʟᴀɴ."
+  clan-chat-off: "{p_clan} &cᴄʟᴀɴ ᴄʜᴀᴛ ᴅɪꜱᴀʙʟᴇᴅ."
+  clan-chat-format: "&8[&6ᴄʟᴀɴ&8] &6{role} &e{player}&8: "
+  clan-members-header: "{p_clan} &7ᴍᴇᴍʙᴇʀꜱ ᴏꜰ &6{name} &8({count})"
+  clan-members-entry: "&8- {role} &e{player} {status}"
+  clan-list-empty: "{p_clan} &cᴛʜᴇʀᴇ ᴀʀᴇ ɴᴏ ᴄʟᴀɴꜱ ʏᴇᴛ."
+  clan-list-header: "{p_clan} &7ᴄʟᴀɴꜱ &8(ᴘᴀɢᴇ {page}/{pages})"
+  clan-list-entry: "&8- &6{name} &7[{tag}] &8| &e{members} &7ᴍᴇᴍʙᴇʀꜱ"

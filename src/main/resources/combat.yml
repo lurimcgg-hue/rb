@@ -1,0 +1,48 @@
+# ===== Combat tag (ᴄᴏᴍʙᴀᴛʀᴇᴠᴏɴ) =====
+# Hit a player -> both are tagged. While tagged: no commands, no entering safe zones,
+# and leaving the game = drop everything + die. Use /revon reload after editing.
+enabled: true
+combat-time: 15              # seconds
+punish-on-kick: false        # true = a kick while tagged also counts as combat log
+block-commands: true
+allowed-commands: []         # commands allowed in combat, without "/": [msg, r]
+
+# the progress bar shown on the action bar
+bar:
+  symbol: "▪"
+  on-color: "&a"
+  off-color: "&8"
+
+safe-zones:
+  block-entry: true
+  push-speed: 0.8
+  # radius (blocks) around the /setspwan location that counts as safe zone. 0 = off
+  spawn-radius: 0
+  # WorldGuard regions (only if WorldGuard is installed). A region counts when its name CONTAINS one of these
+  worldguard:
+    enabled: true
+    region-names:
+      - "spawn"
+      - "safe_zone"
+  # your own cuboid safe zones (works without WorldGuard)
+  # regions:
+  #   hub:
+  #     world: world
+  #     x1: -50
+  #     y1: 0
+  #     z1: -50
+  #     x2: 50
+  #     y2: 255
+  #     z2: 50
+  regions: {}
+
+messages:
+  combat-bar: "&6&l{target} &8&l┃ {bar} &8&l┃ &e&l{time}ꜱ"
+  combat-ended-bar: "&a&lᴄᴏᴍʙᴀᴛ ᴇɴᴅᴇᴅ"
+  combat-safezone: "{p_combat} &cʏᴏᴜ ᴄᴀɴɴᴏᴛ ᴇɴᴛᴇʀ ᴛʜᴇ ꜱᴀꜰᴇᴢᴏɴᴇ ᴅᴜʀɪɴɢ ᴄᴏᴍʙᴀᴛ!"
+  combat-command: "{p_combat} &cʏᴏᴜ ᴄᴀɴɴᴏᴛ ᴜꜱᴇ ᴄᴏᴍᴍᴀɴᴅꜱ ᴅᴜʀɪɴɢ ᴄᴏᴍʙᴀᴛ!"
+  combat-quit: "{p_combat} &e{player} &cʟᴇꜰᴛ ᴛʜᴇ ɢᴀᴍᴇ ᴅᴜʀɪɴɢ ᴄᴏᴍʙᴀᴛ ᴀɴᴅ ᴅɪᴇᴅ!"
+  combat-kill-title: "&6&lᴋɪʟʟ"
+  combat-kill-subtitle: "&7ʏᴏᴜ ᴋɪʟʟᴇᴅ &6{victim}"
+  combat-death-title: "&4&lᴅᴇᴀᴛʜ"
+  combat-death-subtitle: "&7ʏᴏᴜ ᴡᴇʀᴇ ᴋɪʟʟᴇᴅ ʙʏ &4{attacker}"

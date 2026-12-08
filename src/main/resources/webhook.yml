@@ -1,0 +1,32 @@
+# ===== Discord webhook =====
+# Used for: AntiOP / AntiCMD kicks and the command log (revon.v.cmd).
+# After editing use /revon reload, test with /revon webhooktest
+# Keep this file private - anyone with the url can post in your channel.
+enabled: true
+url: "https://discord.com/api/webhooks/1579214207897968661/0NkXM5ZbGk8Tf4OXHHfqMSNTCqkEZmRfv91cr22Q_9M-eUUy5N7Ls6SC_U6l_5y5pMJt"
+username: "RevonMC Protection"
+avatar-url: ""
+use-embed: true
+color: "#FF5555"
+# placeholders: {type} {player} {reason}
+template: "# الحمايه {type}\n**الاسم:** {player}\n**السبب:** {reason}"
+
+# Every command typed by a player who has the permission revon.v.cmd is sent to Discord
+# as   name: /command     (example:  HUMANexe: /kill QassemX )
+command-log:
+  enabled: true
+  url: ""                    # empty = same webhook as above
+  username: "RevonMC Commands"
+  avatar-url: ""
+  template: "{player}: {command}"
+  ignore:                    # never sent (passwords!)
+    - login
+    - l
+    - log
+    - register
+    - reg
+    - unregister
+    - changepassword
+    - changepass
+    - cp
+    - passwd

@@ -1,0 +1,262 @@
+name: RevonMC
+version: '2.2.0'
+main: net.revon.revonmc.RevonMC
+api-version: '1.21'
+author: Revon MC
+description: Revon MC core plugin + kits + combat tag + clans
+softdepend: [Vault, PlaceholderAPI, WorldGuard, WorldEdit, FastAsyncWorldEdit, MultiverseCore]
+load: POSTWORLD
+
+commands:
+  ta:
+    description: "Show a title on every player screen"
+    usage: "/ta <text>"
+    permission: revon.ta
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  offpl:
+    description: "Hide the plugin list reply"
+    usage: "/offpl"
+    aliases: [offplugin]
+    permission: revon.plugins
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  onpl:
+    description: "Show the plugin list reply"
+    usage: "/onpl"
+    aliases: [onplugin]
+    permission: revon.plugins
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  setspwan:
+    description: "Set the spawn point (join / death / /spwan) - OP only"
+    usage: "/setspwan"
+    aliases: [vsetspawn]
+  spwan:
+    description: "Teleport to the spawn point"
+    usage: "/spwan"
+    aliases: [vspawn]
+  antispam:
+    description: "Toggle chat anti-spam"
+    usage: "/antispam <on|off>"
+    permission: revon.antispam
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  revon:
+    description: "Revon MC admin command"
+    usage: "/revon reload"
+    permission: revon.admin
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  fly:
+    description: "Toggle flight"
+    usage: "/fly [player]"
+    permission: revon.fly
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  heal:
+    description: "Restore health"
+    usage: "/heal [player]"
+    permission: revon.heal
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  feed:
+    description: "Restore hunger"
+    usage: "/feed [player]"
+    permission: revon.feed
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  gm:
+    description: "Change gamemode"
+    usage: "/gm <mode> [player]"
+    permission: revon.gm
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  vanish:
+    description: "Toggle vanish"
+    usage: "/vanish"
+    aliases: [v]
+    permission: revon.vanish
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  clearchat:
+    description: "Clear the chat"
+    usage: "/clearchat"
+    permission: revon.clearchat
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  broadcast:
+    description: "Broadcast a message"
+    usage: "/broadcast <text>"
+    aliases: [bc]
+    permission: revon.broadcast
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  ping:
+    description: "Show ping"
+    usage: "/ping [player]"
+    permission: revon.ping
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  rules:
+    description: "Show server rules"
+    usage: "/rules"
+    permission: revon.rules
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  discord:
+    description: "Show the discord link"
+    usage: "/discord"
+    aliases: [dis]
+    permission: revon.discord
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  tpall:
+    description: "Teleport everyone to you"
+    usage: "/tpall"
+    permission: revon.tpall
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  sethome:
+    description: "Set a home"
+    usage: "/sethome [name]"
+    permission: revon.home.set
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  home:
+    description: "Teleport to a home"
+    usage: "/home [name]"
+    permission: revon.home.use
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  delhome:
+    description: "Delete a home"
+    usage: "/delhome <name>"
+    permission: revon.home.delete
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  homes:
+    description: "List your homes"
+    usage: "/homes"
+    permission: revon.home.list
+    permission-message: "§6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ§f» §cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  kit:
+    description: "Kits system"
+    usage: "/kit"
+    aliases: [kits, playerkits]
+  clan:
+    description: "Clans"
+    usage: "/clan help"
+    aliases: [clans]
+  cc:
+    description: "Clan chat"
+    usage: "/cc <message>"
+  antiop:
+    description: "AntiOP protection"
+    usage: "/antiop <on|off|status|whitelist>"
+  anticmd:
+    description: "AntiCmd protection"
+    usage: "/anticmd <on|off|status|whitelist|add|remove|list>"
+
+permissions:
+  revon.*:
+    description: All Revon permissions
+    default: op
+    children:
+      revon.ta: true
+      revon.plugins: true
+      revon.spawn.set: true
+      revon.spawn.use: true
+      revon.spawn.bypass: true
+      revon.antispam: true
+      revon.antispam.bypass: true
+      revon.admin: true
+      revon.fly: true
+      revon.heal: true
+      revon.feed: true
+      revon.gm: true
+      revon.others: true
+      revon.vanish: true
+      revon.vanish.see: true
+      revon.clearchat: true
+      revon.clearchat.bypass: true
+      revon.broadcast: true
+      revon.ping: true
+      revon.rules: true
+      revon.discord: true
+      revon.tpall: true
+      revon.home.set: true
+      revon.home.use: true
+      revon.home.delete: true
+      revon.home.list: true
+      revon.homes.unlimited: true
+      revon.protection.notify: true
+      revon.cmd.bypass: true
+      revon.combat.bypass: true
+      revon.clan.use: true
+      revon.clan.create: true
+      revon.clan.admin: true
+      revon.clan.spy: true
+      playerkits.admin: true
+  revon.ta:
+    default: op
+  revon.plugins:
+    default: op
+  revon.spawn.set:
+    default: op
+  revon.spawn.use:
+    description: Use /spawn (everybody)
+    default: true
+  revon.spawn.bypass:
+    description: /spawn without the countdown
+    default: op
+  revon.antispam:
+    default: op
+  revon.antispam.bypass:
+    default: op
+  revon.admin:
+    default: op
+  revon.fly:
+    default: op
+  revon.heal:
+    default: op
+  revon.feed:
+    default: op
+  revon.gm:
+    default: op
+  revon.others:
+    default: op
+  revon.vanish:
+    default: op
+  revon.vanish.see:
+    default: op
+  revon.clearchat:
+    default: op
+  revon.clearchat.bypass:
+    default: op
+  revon.broadcast:
+    default: op
+  revon.ping:
+    default: true
+  revon.rules:
+    default: true
+  revon.discord:
+    default: true
+  revon.tpall:
+    default: op
+  revon.home.set:
+    default: true
+  revon.home.use:
+    default: true
+  revon.home.delete:
+    default: true
+  revon.home.list:
+    default: true
+  revon.homes.unlimited:
+    default: op
+  revon.protection.notify:
+    default: op
+  revon.cmd.bypass:
+    default: op
+  revon.v.cmd:
+    description: Commands typed by this player are logged to Discord
+    default: false
+  revon.clan.use:
+    description: Use /clan and /cc
+    default: true
+  revon.clan.create:
+    description: Create clans
+    default: true
+  revon.clan.admin:
+    description: Clan admin commands
+    default: op
+  revon.clan.spy:
+    description: See clan chat of every clan
+    default: op
+  revon.combat.bypass:
+    description: Never combat tagged (no restrictions, no combat-log punishment)
+    default: op
+  playerkits.admin:
+    description: Kits system admin (/kit create, edit, give, reset, reload ...)
+    default: op

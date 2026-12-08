@@ -1,0 +1,16 @@
+# ===== /ta settings =====
+# Colors: name (BLUE, RED, GOLD ...) or hex (#FFAA00)
+title: "&lʀᴇᴠᴏɴ ᴍᴄ"
+title-color: "GOLD"
+subtitle-color: "WHITE"
+fade-in: 10          # ticks (20 = 1 second)
+stay: 60
+fade-out: 20
+sound:
+  enabled: true
+  name: "entity.experience_orb.pickup"
+  volume: 0.5
+  pitch: 1.0
+
+messages:
+  ta-usage: "{p_system} &cᴜꜱᴀɢᴇ: /ta <text>"

@@ -1,0 +1,75 @@
+# ===== Revon MC - general settings =====
+# Each big feature has its own file: ta.yml spawn.yml antispam.yml antiop.yml anticmd.yml discord.yml combat.yml clan.yml
+# The kits system (ᴋɪᴛꜱʀᴇᴠᴏɴ) keeps its files in plugins/RevonMC/kits-system/
+# Texts support & color codes and &#RRGGBB. After editing use /revon reload
+
+homes:
+  max: 3               # revon.homes.unlimited bypasses it
+
+clearchat:
+  lines: 100
+
+rules:
+  lines:
+    - "&71. ʀᴇꜱᴘᴇᴄᴛ ᴀʟʟ ᴘʟᴀʏᴇʀꜱ"
+    - "&72. ɴᴏ ᴄʜᴇᴀᴛɪɴɢ ᴏʀ ʜᴀᴄᴋꜱ"
+    - "&73. ɴᴏ ꜱᴘᴀᴍ ᴏʀ ᴀᴅᴠᴇʀᴛɪꜱɪɴɢ"
+    - "&74. ʟɪꜱᴛᴇɴ ᴛᴏ ᴛʜᴇ ꜱᴛᴀꜰꜰ"
+
+prefixes:
+  system: "&6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ&f»"
+  spawn: "&6ꜱᴘᴡᴀɴʀᴇᴠᴏɴ&f»"
+  spam: "&6ꜱᴘᴀᴍʀᴇᴠᴏɴ&f»"
+  home: "&6ʜᴏᴍᴇʀᴇᴠᴏɴ&f»"
+  broadcast: "&6ʙʀᴏᴀᴅᴄᴀꜱᴛʀᴇᴠᴏɴ&f»"
+  antiop: "&6ᴀɴᴛɪᴏᴘʀᴇᴠᴏɴ&f»"
+  anticmd: "&6ᴀɴᴛɪᴄᴍᴅʀᴇᴠᴏɴ&f»"
+  combat: "&6ᴄᴏᴍʙᴀᴛʀᴇᴠᴏɴ&f»"
+  clan: "&6ᴄʟᴀɴʀᴇᴠᴏɴ&f»"
+
+messages:
+  no-permission: "{p_system} &cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡʀɪᴛᴇ ᴛʜɪꜱ."
+  players-only: "{p_system} &cᴏɴʟʏ ᴘʟᴀʏᴇʀꜱ ᴄᴀɴ ᴜꜱᴇ ᴛʜɪꜱ."
+  player-not-found: "{p_system} &cᴘʟᴀʏᴇʀ ɴᴏᴛ ꜰᴏᴜɴᴅ."
+  no-permission-others: "{p_system} &cʏᴏᴜ ᴄᴀɴɴᴏᴛ ᴜꜱᴇ ᴛʜɪꜱ ᴏɴ ᴏᴛʜᴇʀ ᴘʟᴀʏᴇʀꜱ."
+  plugins-hidden: "{p_system} &aᴘʟᴜɢɪɴꜱ ʟɪꜱᴛ ɪꜱ ɴᴏᴡ ʜɪᴅᴅᴇɴ"
+  plugins-shown: "{p_system} &aᴘʟᴜɢɪɴꜱ ʟɪꜱᴛ ɪꜱ ɴᴏᴡ ᴠɪꜱɪʙʟᴇ"
+  reloaded: "{p_system} &aʀᴇʟᴏᴀᴅᴇᴅ"
+  fly-on: "{p_system} &aꜰʟɪɢʜᴛ ᴍᴏᴅᴇ ᴇɴᴀʙʟᴇᴅ"
+  fly-off: "{p_system} &cꜰʟɪɢʜᴛ ᴍᴏᴅᴇ ᴅɪꜱᴀʙʟᴇᴅ"
+  fly-other-on: "{p_system} &aꜰʟɪɢʜᴛ ᴇɴᴀʙʟᴇᴅ ꜰᴏʀ &e{player}"
+  fly-other-off: "{p_system} &cꜰʟɪɢʜᴛ ᴅɪꜱᴀʙʟᴇᴅ ꜰᴏʀ &e{player}"
+  fly-gamemode: "{p_system} &cꜰʟɪɢʜᴛ ɪꜱ ᴀʟᴡᴀʏꜱ ᴇɴᴀʙʟᴇᴅ ɪɴ ᴛʜɪꜱ ɢᴀᴍᴇᴍᴏᴅᴇ"
+  healed: "{p_system} &aʏᴏᴜ ʜᴀᴠᴇ ʙᴇᴇɴ ʜᴇᴀʟᴇᴅ"
+  heal-other: "{p_system} &aʏᴏᴜ ʜᴇᴀʟᴇᴅ &e{player}"
+  fed: "{p_system} &aʏᴏᴜʀ ʜᴜɴɢᴇʀ ʜᴀꜱ ʙᴇᴇɴ ʀᴇꜱᴛᴏʀᴇᴅ"
+  feed-other: "{p_system} &aʏᴏᴜ ꜰᴇᴅ &e{player}"
+  gm-usage: "{p_system} &cᴜꜱᴀɢᴇ: /gm <0|1|2|3|s|c|a|sp> [player]"
+  gm-invalid: "{p_system} &cɪɴᴠᴀʟɪᴅ ɢᴀᴍᴇᴍᴏᴅᴇ"
+  gm-set: "{p_system} &aʏᴏᴜʀ ɢᴀᴍᴇᴍᴏᴅᴇ ɪꜱ ɴᴏᴡ &e{mode}"
+  gm-set-other: "{p_system} &aɢᴀᴍᴇᴍᴏᴅᴇ ᴏꜰ &e{player} &aɪꜱ ɴᴏᴡ &e{mode}"
+  vanish-on: "{p_system} &aᴠᴀɴɪꜱʜ ᴇɴᴀʙʟᴇᴅ, ɴᴏʙᴏᴅʏ ᴄᴀɴ ꜱᴇᴇ ʏᴏᴜ"
+  vanish-off: "{p_system} &cᴠᴀɴɪꜱʜ ᴅɪꜱᴀʙʟᴇᴅ, ʏᴏᴜ ᴀʀᴇ ᴠɪꜱɪʙʟᴇ"
+  chat-cleared: "{p_system} &7ᴄʜᴀᴛ ʜᴀꜱ ʙᴇᴇɴ ᴄʟᴇᴀʀᴇᴅ ʙʏ &e{player}"
+  broadcast-usage: "{p_system} &cᴜꜱᴀɢᴇ: /broadcast <text>"
+  broadcast: "{p_broadcast} &f{message}"
+  ping-self: "{p_system} &7ʏᴏᴜʀ ᴘɪɴɢ: {ping} &7ᴍꜱ"
+  ping-other: "{p_system} &7ᴘɪɴɢ ᴏꜰ &e{player}&7: {ping} &7ᴍꜱ"
+  rules-header: "{p_system} &fꜱᴇʀᴠᴇʀ ʀᴜʟᴇꜱ"
+  tpall-done: "{p_system} &aᴛᴇʟᴇᴘᴏʀᴛᴇᴅ &e{count} &aᴘʟᴀʏᴇʀꜱ ᴛᴏ ʏᴏᴜ"
+  tpall-none: "{p_system} &cɴᴏ ᴏᴛʜᴇʀ ᴘʟᴀʏᴇʀꜱ ᴏɴʟɪɴᴇ"
+  tpall-target: "{p_system} &7ʏᴏᴜ ʜᴀᴠᴇ ʙᴇᴇɴ ᴛᴇʟᴇᴘᴏʀᴛᴇᴅ ᴛᴏ &e{player}"
+  home-set: "{p_home} &aʜᴏᴍᴇ &e{name} &aʜᴀꜱ ʙᴇᴇɴ ꜱᴇᴛ"
+  home-limit: "{p_home} &cʏᴏᴜ ʀᴇᴀᴄʜᴇᴅ ᴛʜᴇ ᴍᴀxɪᴍᴜᴍ ᴏꜰ &e{max} &cʜᴏᴍᴇꜱ"
+  home-missing: "{p_home} &cʜᴏᴍᴇ &e{name} &cᴅᴏᴇꜱ ɴᴏᴛ ᴇxɪꜱᴛ"
+  home-none: "{p_home} &cʏᴏᴜ ʜᴀᴠᴇ ɴᴏ ʜᴏᴍᴇꜱ, ᴜꜱᴇ /sethome"
+  home-list: "{p_home} &7ʏᴏᴜʀ ʜᴏᴍᴇꜱ: &e{homes}"
+  home-deleted: "{p_home} &aʜᴏᴍᴇ &e{name} &aʜᴀꜱ ʙᴇᴇɴ ᴅᴇʟᴇᴛᴇᴅ"
+  home-teleport: "{p_home} &aᴛᴇʟᴇᴘᴏʀᴛᴇᴅ ᴛᴏ ʜᴏᴍᴇ &e{name}"
+  home-unsafe: "{p_home} &cᴛʜɪꜱ ʜᴏᴍᴇ ɪꜱ ɴᴏᴛ ꜱᴀꜰᴇ"
+  home-invalid-name: "{p_home} &cɪɴᴠᴀʟɪᴅ ɴᴀᴍᴇ, ᴜꜱᴇ ᴀ-ᴢ 0-9 _ - ᴜᴘ ᴛᴏ 16 ᴄʜᴀʀᴀᴄᴛᴇʀꜱ"
+  home-usage-del: "{p_home} &cᴜꜱᴀɢᴇ: /delhome <name>"
+  cc-usage: "&6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ&f» &cᴜꜱᴀɢᴇ: {usage}"
+  cc-invalid-arg: "&6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ&f» &cɪɴᴠᴀʟɪᴅ ᴀʀɢᴜᴍᴇɴᴛ"
+  cc-cooldown: "&6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ&f» &cᴡᴀɪᴛ &e{seconds} &cꜱᴇᴄᴏɴᴅꜱ ʙᴇꜰᴏʀᴇ ᴜꜱɪɴɢ ᴛʜɪꜱ ᴀɢᴀɪɴ"
+  webhook-test: "&6ꜱʏꜱᴛᴇᴍʀᴇᴠᴏɴ&f» &aᴛᴇꜱᴛ ᴍᴇꜱꜱᴀɢᴇ ꜱᴇɴᴛ ᴛᴏ ᴛʜᴇ ᴡᴇʙʜᴏᴏᴋ"

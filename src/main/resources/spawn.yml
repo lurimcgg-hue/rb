@@ -1,0 +1,24 @@
+# ===== /spwan and /setspwan settings =====
+# /setspwan (OP only) saves the one spawn point used when a player joins, dies or types /spwan.
+delay-seconds: 5            # countdown of /spawn. 0 = instant. Players with revon.spawn.bypass skip it
+on-join: true               # teleport players to the spawn when they join
+on-every-join: true         # false = only the very first join
+on-death: true              # respawn at the spawn after dying
+keep-bed-respawn: false     # true = players with a bed / respawn anchor still respawn there
+cancel-on-move: true        # moving cancels the /spawn countdown
+cancel-on-damage: true      # taking damage cancels the /spawn countdown
+sound:
+  name: "entity.experience_orb.pickup"
+  volume: 0.6
+  base-pitch: 0.6    # pitch of the first second
+  pitch-step: 0.3    # added every second
+
+messages:
+  spawn-set: "{p_spawn} &aꜱᴘᴀᴡɴ ʜᴀꜱ ʙᴇᴇɴ ꜱᴇᴛ"
+  spawn-missing: "{p_spawn} &cꜱᴘᴀᴡɴ ɪꜱ ɴᴏᴛ ꜱᴇᴛ ʏᴇᴛ"
+  spawn-unsafe: "{p_spawn} &cᴛʜɪꜱ ʟᴏᴄᴀᴛɪᴏɴ ɪꜱ ɴᴏᴛ ꜱᴀꜰᴇ"
+  spawn-busy: "{p_spawn} &cʏᴏᴜ ᴀʀᴇ ᴀʟʀᴇᴀᴅʏ ᴛᴇʟᴇᴘᴏʀᴛɪɴɢ"
+  spawn-countdown: "{p_spawn} &7ᴛᴇʟᴇᴘᴏʀᴛ ᴀꜰᴛᴇʀ &e{seconds}"
+  spawn-done: "{p_spawn} &aᴛᴇʟᴇᴘᴏʀᴛᴇᴅ"
+  spawn-failed: "{p_spawn} &cᴛᴇʟᴇᴘᴏʀᴛ ꜰᴀɪʟᴇᴅ"
+  spawn-cancelled: "{p_spawn} &cᴛᴇʟᴇᴘᴏʀᴛ ᴄᴀɴᴄᴇʟʟᴇᴅ"

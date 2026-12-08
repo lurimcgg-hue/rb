@@ -1,0 +1,11 @@
+# ===== Join / quit / kill messages =====
+# %name% = player name. An empty text ("") hides the message.
+enabled: true           # false = default Minecraft join/quit messages
+hide-vanished: true     # no quit message for vanished players
+join: "&7[&a+&7] &fᴊᴏɪɴ &6%name%"
+quit: "&7[&c-&7] &fᴇxɪᴛ &6%name%"
+
+# Kill message: %1% = victim (red)   %2% = killer (green)   %3% = weapon (gold)
+kill-enabled: true      # false = default Minecraft death messages
+kill: "&c%1% &7ᴋɪʟʟᴇᴅ ʙʏ &a%2% &7ᴜꜱɪɴɢ &6%3%"
+kill-no-item: "ꜰɪꜱᴛ"        # shown as %3% when the killer holds nothing

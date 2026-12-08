@@ -1,0 +1,25 @@
+# ===== AntiOP =====
+# Anyone NOT in the whitelist who types /op or /deop gets kicked.
+# The whitelist = the only accounts that can use /op /deop and manage /antiop and /anticmd.
+# Entries can be a player name or a UUID (use UUIDs if your server is offline-mode!).
+enabled: true
+notify: true                 # tell staff with revon.protection.notify
+strip-op-on-join: false      # true = remove OP from non-whitelisted players when they join
+kick-command: "kick {player} {reason}"
+reason-op: "ᴀɴᴛɪᴏᴘ» محاوله استخدام امر /op"
+reason-deop: "ᴀɴᴛɪᴏᴘ» محاوله استخدام امر /deop"
+whitelist:
+  - "HUMANexe"
+
+messages:
+  antiop-usage: "{p_antiop} &cᴜꜱᴀɢᴇ: /antiop <on|off|status|whitelist>"
+  antiop-on: "{p_antiop} &aᴀɴᴛɪᴏᴘ ᴇɴᴀʙʟᴇᴅ"
+  antiop-off: "{p_antiop} &cᴀɴᴛɪᴏᴘ ᴅɪꜱᴀʙʟᴇᴅ"
+  antiop-status: "{p_antiop} &7ꜱᴛᴀᴛᴜꜱ: {state}"
+  antiop-wl-added: "{p_antiop} &a&e{name} &aᴀᴅᴅᴇᴅ ᴛᴏ ᴛʜᴇ ᴡʜɪᴛᴇʟɪꜱᴛ"
+  antiop-wl-exists: "{p_antiop} &c&e{name} &cɪꜱ ᴀʟʀᴇᴀᴅʏ ᴡʜɪᴛᴇʟɪꜱᴛᴇᴅ"
+  antiop-wl-removed: "{p_antiop} &a&e{name} &aʀᴇᴍᴏᴠᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ᴡʜɪᴛᴇʟɪꜱᴛ"
+  antiop-wl-missing: "{p_antiop} &c&e{name} &cɪꜱ ɴᴏᴛ ɪɴ ᴛʜᴇ ᴡʜɪᴛᴇʟɪꜱᴛ"
+  antiop-wl-list: "{p_antiop} &7ᴡʜɪᴛᴇʟɪꜱᴛ: &e{names}"
+  antiop-wl-invalid: "{p_antiop} &cɪɴᴠᴀʟɪᴅ ɴᴀᴍᴇ ᴏʀ ᴜᴜɪᴅ"
+  antiop-notify: "{p_antiop} &7&c{player} &7ᴛʀɪᴇᴅ ᴛᴏ ᴜꜱᴇ &e{command} &7ᴀɴᴅ ᴡᴀꜱ ᴋɪᴄᴋᴇᴅ"

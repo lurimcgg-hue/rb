@@ -1,0 +1,35 @@
+# ===== AntiCmd =====
+# Anyone NOT in the whitelist who types one of these commands gets kicked.
+# Write the command exactly as typed: "//cut" for WorldEdit, "/kill" for kill ...
+# Add / remove in game: /anticmd add <cmd>   /anticmd remove <cmd>
+enabled: true
+notify: true
+kick-command: "kick {player} {reason}"
+reason: "ᴀɴᴛɪᴄᴍᴅ» محاوله استخدام امر {command}"
+whitelist:
+  - "HUMANexe"
+commands:
+  - "//cut"
+  - "//air"
+  - "/kill"
+  - "/killall"
+  - "/ta"
+
+messages:
+  anticmd-usage: "{p_anticmd} &cᴜꜱᴀɢᴇ: /anticmd <on|off|status|whitelist|add|remove|list>"
+  anticmd-on: "{p_anticmd} &aᴀɴᴛɪᴄᴍᴅ ᴇɴᴀʙʟᴇᴅ"
+  anticmd-off: "{p_anticmd} &cᴀɴᴛɪᴄᴍᴅ ᴅɪꜱᴀʙʟᴇᴅ"
+  anticmd-status: "{p_anticmd} &7ꜱᴛᴀᴛᴜꜱ: {state}"
+  anticmd-wl-added: "{p_anticmd} &a&e{name} &aᴀᴅᴅᴇᴅ ᴛᴏ ᴛʜᴇ ᴡʜɪᴛᴇʟɪꜱᴛ"
+  anticmd-wl-exists: "{p_anticmd} &c&e{name} &cɪꜱ ᴀʟʀᴇᴀᴅʏ ᴡʜɪᴛᴇʟɪꜱᴛᴇᴅ"
+  anticmd-wl-removed: "{p_anticmd} &a&e{name} &aʀᴇᴍᴏᴠᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ᴡʜɪᴛᴇʟɪꜱᴛ"
+  anticmd-wl-missing: "{p_anticmd} &c&e{name} &cɪꜱ ɴᴏᴛ ɪɴ ᴛʜᴇ ᴡʜɪᴛᴇʟɪꜱᴛ"
+  anticmd-wl-list: "{p_anticmd} &7ᴡʜɪᴛᴇʟɪꜱᴛ: &e{names}"
+  anticmd-wl-invalid: "{p_anticmd} &cɪɴᴠᴀʟɪᴅ ɴᴀᴍᴇ ᴏʀ ᴜᴜɪᴅ"
+  anticmd-notify: "{p_anticmd} &7&c{player} &7ᴛʀɪᴇᴅ ᴛᴏ ᴜꜱᴇ &e{command} &7ᴀɴᴅ ᴡᴀꜱ ᴋɪᴄᴋᴇᴅ"
+  anticmd-cmd-added: "{p_anticmd} &a&e{command} &aᴀᴅᴅᴇᴅ ᴛᴏ ᴘʀᴏᴛᴇᴄᴛᴇᴅ ᴄᴏᴍᴍᴀɴᴅꜱ"
+  anticmd-cmd-exists: "{p_anticmd} &c&e{command} &cɪꜱ ᴀʟʀᴇᴀᴅʏ ᴘʀᴏᴛᴇᴄᴛᴇᴅ"
+  anticmd-cmd-removed: "{p_anticmd} &a&e{command} &aʀᴇᴍᴏᴠᴇᴅ ꜰʀᴏᴍ ᴘʀᴏᴛᴇᴄᴛᴇᴅ ᴄᴏᴍᴍᴀɴᴅꜱ"
+  anticmd-cmd-missing: "{p_anticmd} &c&e{command} &cɪꜱ ɴᴏᴛ ᴘʀᴏᴛᴇᴄᴛᴇᴅ"
+  anticmd-cmd-list: "{p_anticmd} &7ᴘʀᴏᴛᴇᴄᴛᴇᴅ ᴄᴏᴍᴍᴀɴᴅꜱ: &e{commands}"
+  anticmd-cmd-invalid: "{p_anticmd} &cɪɴᴠᴀʟɪᴅ ᴄᴏᴍᴍᴀɴᴅ"

@@ -1,0 +1,91 @@
+cooldown: 43200
+permission_required: true
+items:
+  1:
+    id: DIAMOND_AXE
+    amount: 1
+  2:
+    id: DIAMOND_PICKAXE
+    amount: 1
+  3:
+    id: DIAMOND_SWORD
+    name: "&6ꜱᴜᴘᴇʀ ꜱᴡᴏʀᴅ"
+    amount: 1
+    lore:
+      - "&7ʙᴇꜱᴛ ꜱᴡᴏʀᴅ ᴏɴ ᴛʜᴇ ꜱᴇʀᴠᴇʀ."
+      - ""
+      - "&7ᴏᴡɴᴇʀ: &6%player_name%"
+    enchants:
+      - "FIRE_ASPECT;5"
+actions:
+  claim:
+    1:
+      action: "console_command: bc &6%player% &ejust claimed a &aDIAMOND KIT&e!"
+      display_item:
+        id: BOOK
+        name: "&6ᴀɴɴᴏᴜɴᴄᴇᴍᴇɴᴛ"
+        lore:
+          - "&7ᴄʟᴀɪᴍɪɴɢ ᴛʜɪꜱ ᴋɪᴛ ᴡɪʟʟ ꜱᴇɴᴅ ᴀɴ ᴀɴɴᴏᴜɴᴄᴇᴍᴇɴᴛ"
+          - "&7ᴛᴏ ᴛʜᴇ ᴡʜᴏʟᴇ ꜱᴇʀᴠᴇʀ."
+    2:
+      action: "playsound: BLOCK_NOTE_BLOCK_PLING;10;2"
+  error:
+    1:
+      action: "playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1"
+requirements:
+  one_time_requirements: false
+  price: 5000
+  message:
+  - '&fʏᴏᴜ ɴᴇᴇᴅ $5000'
+  - '&8ꜱᴛᴀᴛᴜꜱ: &7$%vault_eco_balance% %status_symbol_price%'
+  - ''
+  - '&fʏᴏᴜ ɴᴇᴇᴅ ʟᴇᴠᴇʟ 20+'
+  - '&8ꜱᴛᴀᴛᴜꜱ: &7%player_level% %status_symbol_requirement_1%'
+  extra_requirements:
+  - "%player_level% >= 20"
+display:
+  default:
+    id: DIAMOND_SWORD
+    name: '&6&lᴅɪᴀᴍᴏɴᴅ &6ᴋɪᴛ'
+    amount: 1
+    lore:
+      - '&fᴛʜɪꜱ ᴋɪᴛ ɪɴᴄʟᴜᴅᴇꜱ:'
+      - '&8- &7x1 ᴅɪᴀᴍᴏɴᴅ ᴀxᴇ'
+      - '&8- &7x1 ᴅɪᴀᴍᴏɴᴅ ᴘɪᴄᴋᴀxᴇ'
+      - '&8- &7x1 ᴅɪᴀᴍᴏɴᴅ ꜱᴡᴏʀᴅ'
+      - ''
+      - '&7ᴄᴏᴏʟᴅᴏᴡɴ: &e12 ʜᴏᴜʀꜱ'
+      - '&7ᴘʀɪᴄᴇ: &a$5000'
+      - ''
+      - '&aʟᴇꜰᴛ ᴄʟɪᴄᴋ ᴛᴏ ʙᴜʏ!'
+      - '&eʀɪɢʜᴛ ᴄʟɪᴄᴋ ᴛᴏ ᴘʀᴇᴠɪᴇᴡ!'
+    item_flags:
+      - HIDE_ATTRIBUTES
+  no_permission:
+    id: BARRIER
+    name: '&6&lᴅɪᴀᴍᴏɴᴅ &6ᴋɪᴛ'
+    amount: 1
+    lore:
+      - '&fᴛʜɪꜱ ᴋɪᴛ ɪɴᴄʟᴜᴅᴇꜱ:'
+      - '&8- &7x1 ᴅɪᴀᴍᴏɴᴅ ᴀxᴇ'
+      - '&8- &7x1 ᴅɪᴀᴍᴏɴᴅ ᴘɪᴄᴋᴀxᴇ'
+      - '&8- &7x1 ᴅɪᴀᴍᴏɴᴅ ꜱᴡᴏʀᴅ'
+      - ''
+      - '&cʏᴏᴜ ᴅᴏɴ''ᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴꜱ'
+      - '&cᴛᴏ ᴄʟᴀɪᴍ ᴛʜɪꜱ ᴋɪᴛ.'
+      - ''
+      - '&7ʏᴏᴜ ɴᴇᴇᴅ: &eᴠɪᴘ&6+ &7ʀᴀɴᴋ.'
+  cooldown:
+    id: DIAMOND_SWORD
+    name: '&6&lᴅɪᴀᴍᴏɴᴅ &6ᴋɪᴛ'
+    amount: 1
+    lore:
+      - '&fᴛʜɪꜱ ᴋɪᴛ ɪɴᴄʟᴜᴅᴇꜱ:'
+      - '&8- &7x1 ᴅɪᴀᴍᴏɴᴅ ᴀxᴇ'
+      - '&8- &7x1 ᴅɪᴀᴍᴏɴᴅ ᴘɪᴄᴋᴀxᴇ'
+      - '&8- &7x1 ᴅɪᴀᴍᴏɴᴅ ꜱᴡᴏʀᴅ'
+      - ''
+      - '&cʏᴏᴜ ɴᴇᴇᴅ ᴛᴏ ᴡᴀɪᴛ &7%time%'
+      - '&cᴛᴏ ᴄʟᴀɪᴍ ᴛʜɪꜱ ᴋɪᴛ ᴀɢᴀɪɴ.'
+    item_flags:
+      - HIDE_ATTRIBUTES

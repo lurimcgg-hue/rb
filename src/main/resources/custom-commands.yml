@@ -1,0 +1,34 @@
+# ===== Custom commands =====
+# Make your own commands without code. Apply changes with /revon reload (no restart).
+# They cost nothing while nobody uses them.
+#
+# Simple form:
+#   /keyall name   ->  runs a command from the console, hidden from the player
+#
+# Options per command:
+#   description / usage / aliases
+#   permission          the node (default: revon.cmd.<name>), "" = everyone
+#   permission-default  op | true | false  (who gets it when nobody set it)
+#   min-args / max-args number of arguments
+#   tab                 suggestions per argument number (1, 2 ...), "@players" = online players
+#   strict              true = an argument must be one of the 'tab' values
+#   allow-console       false = players only
+#   cooldown            seconds between uses per player (revon.cmd.bypass skips it)
+#   arg-regex           allowed characters of arguments (default: letters digits _ . : -)
+#   command             ONE hidden console command   (shortcut)
+#   actions             several steps instead of 'command':
+#                         console: <cmd> | player: <cmd> | message: <text> | broadcast: <text>
+# Placeholders: {player} {arg1} {arg2} ... {args}
+enabled: true
+commands:
+  keyall:
+    description: "Give a key to all online players"
+    usage: "/keyall <name>"
+    permission: "revon.cmd.keyall"
+    permission-default: "op"
+    min-args: 1
+    max-args: 1
+    tab:
+      1: ["common", "rare", "epic", "legendary"]    # key names shown in the suggestions
+    # CHANGE this to the command of your crates plugin. It runs silently from the console.
+    command: "crates key giveall {arg1} 1"
